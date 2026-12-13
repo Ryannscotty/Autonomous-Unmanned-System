@@ -9208,6 +9208,16 @@
 		)
 		(uuid "5f0e37c9-969c-47d3-b1cc-213fea4f0307")
 	)
+	(label "USART1_TX"
+		(at 264.16 88.9 0)
+		(effects
+			(font
+				(size 0.762 0.762)
+			)
+			(justify left bottom)
+		)
+		(uuid "655cfddf-136e-4018-a54e-11e858eeff2a")
+	)
 	(label "5V"
 		(at 54.61 85.09 0)
 		(effects
@@ -9217,6 +9227,16 @@
 			(justify left bottom)
 		)
 		(uuid "6ccaedb7-7600-414a-9672-aa4628d69815")
+	)
+	(label "USART1_RX"
+		(at 264.16 91.44 0)
+		(effects
+			(font
+				(size 0.762 0.762)
+			)
+			(justify left bottom)
+		)
+		(uuid "8dbcaf3b-629c-4e38-bfb4-bfcdc75153ac")
 	)
 	(label "USB_DN"
 		(at 288.29 93.98 0)

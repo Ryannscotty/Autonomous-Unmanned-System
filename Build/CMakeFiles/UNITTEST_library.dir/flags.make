@@ -4,7 +4,7 @@
 # compile C with arm-none-eabi-gcc
 C_DEFINES = -DSTM32H723xx
 
-C_INCLUDES = -I/home/rscott/Desktop/Flight_Controller/headers -I/home/rscott/Desktop/Flight_Controller/STM32H7/CMSIS/Include -I/home/rscott/Desktop/Flight_Controller/STM32H7/CMSIS/Device/ST/STM32H7xx/Include
+C_INCLUDES = -I/home/rscott/Desktop/Flight_Controller/headers -I/home/rscott/Desktop/Flight_Controller/STM32H7/CMSIS/Include -I/home/rscott/Desktop/Flight_Controller/STM32H7/CMSIS/Device/ST/STM32H7xx/Include -I/home/rscott/Desktop/Flight_Controller/Unity
 
 C_FLAGS = -mcpu=cortex-m7 -mthumb -mfpu=fpv5-d16 -mfloat-abi=hard -Wall -Wextra -O2 -std=c11
 

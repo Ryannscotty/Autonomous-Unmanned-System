@@ -74,13 +74,14 @@ UNITTEST_library
 target_compile_definitions(scheduler_library PRIVATE STM32H723xx)
 target_compile_options(scheduler_library PRIVATE ${ARCH_FLAGS} -Wall -Wextra -O2 -std=c11)
 #############################################################################################################################
-############################################# UNIT TEST  
-file(GLOB_RECURSE UNITTEST_SOURCES CONFIGURE_DEPENDS "HIL_UNIT_TEST/*.c")
+############################################# HIL UNIT TEST  
+file(GLOB_RECURSE UNITTEST_SOURCES CONFIGURE_DEPENDS "Tests/HIL_UNIT_TEST/*.c")
 add_library(UNITTEST_library STATIC ${UNITTEST_SOURCES})
 target_include_directories(UNITTEST_library PUBLIC 
 headers
 STM32H7/CMSIS/Include
 STM32H7/CMSIS/Device/ST/STM32H7xx/Include
+Unity
 )
 target_link_libraries(UNITTEST_library PUBLIC 
 clock_library
@@ -149,6 +150,8 @@ target_include_directories(${PROJECT_NAME}.elf PRIVATE
 add_custom_command(TARGET ${PROJECT_NAME}.elf POST_BUILD
     COMMAND arm-none-eabi-objcopy -O binary ${PROJECT_NAME}.elf "${CMAKE_SOURCE_DIR}/${PROJECT_NAME}.bin"
     COMMENT "Generating flashable binary image at project root: ${PROJECT_NAME}.bin"
+    COMMAND rm "${CMAKE_SOURCE_DIR}/compile_commands.json"
+    COMMAND cp ${CMAKE_SOURCE_DIR}/Build/compile_commands.json ${CMAKE_SOURCE_DIR}/
 )
 ################################################################################################################################
 ## =========================================================================== #

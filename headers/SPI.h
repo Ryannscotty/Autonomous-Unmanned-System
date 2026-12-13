@@ -2,7 +2,7 @@
 #define _SPI_H
 
 ////////////// GY-ICM20498 IMU SENSOR /////////////////////
-void SPI_Init(void);
+void SPI1_Init(void);
 void SPI1_Enable(void);
 void SPI1_Disable(void);
 

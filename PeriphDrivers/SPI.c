@@ -9,7 +9,7 @@
 
 #ifdef GY_ICM_2048V2
 /* dev board testing */ 
-void SPI_Init(void)
+void SPI1_Init(void)
 {
     /* enable Port A and Port B peripheral clock source */
     RCC->AHB4ENR |= (3U << 0);
@@ -76,7 +76,10 @@ void SPI_Init(void)
 
     /* Config the DMA */ 
     RCC->AHB1ENR |= (1 << 0); // DMA1 clock enable
-
+    NVIC_SetPriority(DMA1_Stream0_IRQn,0);
+    NVIC_SetPriority(DMA1_Stream1_IRQn,0);
+    NVIC_EnableIRQ(DMA1_Stream0_IRQn);
+    NVIC_EnableIRQ(DMA1_Stream1_IRQn);
 
 }
 

@@ -97,19 +97,51 @@ CMakeFiles/periph_library.dir/PeriphDrivers/SPI.c.s: cmake_force
 	@$(CMAKE_COMMAND) -E cmake_echo_color --switch=$(COLOR) --green "Compiling C source to assembly CMakeFiles/periph_library.dir/PeriphDrivers/SPI.c.s"
 	arm-none-eabi-gcc $(C_DEFINES) $(C_INCLUDES) $(C_FLAGS) -S /home/rscott/Desktop/Flight_Controller/PeriphDrivers/SPI.c -o CMakeFiles/periph_library.dir/PeriphDrivers/SPI.c.s
 
+CMakeFiles/periph_library.dir/PeriphDrivers/UART1.c.o: CMakeFiles/periph_library.dir/flags.make
+CMakeFiles/periph_library.dir/PeriphDrivers/UART1.c.o: ../PeriphDrivers/UART1.c
+CMakeFiles/periph_library.dir/PeriphDrivers/UART1.c.o: CMakeFiles/periph_library.dir/compiler_depend.ts
+	@$(CMAKE_COMMAND) -E cmake_echo_color --switch=$(COLOR) --green --progress-dir=/home/rscott/Desktop/Flight_Controller/Build/CMakeFiles --progress-num=$(CMAKE_PROGRESS_3) "Building C object CMakeFiles/periph_library.dir/PeriphDrivers/UART1.c.o"
+	arm-none-eabi-gcc $(C_DEFINES) $(C_INCLUDES) $(C_FLAGS) -MD -MT CMakeFiles/periph_library.dir/PeriphDrivers/UART1.c.o -MF CMakeFiles/periph_library.dir/PeriphDrivers/UART1.c.o.d -o CMakeFiles/periph_library.dir/PeriphDrivers/UART1.c.o -c /home/rscott/Desktop/Flight_Controller/PeriphDrivers/UART1.c
+
+CMakeFiles/periph_library.dir/PeriphDrivers/UART1.c.i: cmake_force
+	@$(CMAKE_COMMAND) -E cmake_echo_color --switch=$(COLOR) --green "Preprocessing C source to CMakeFiles/periph_library.dir/PeriphDrivers/UART1.c.i"
+	arm-none-eabi-gcc $(C_DEFINES) $(C_INCLUDES) $(C_FLAGS) -E /home/rscott/Desktop/Flight_Controller/PeriphDrivers/UART1.c > CMakeFiles/periph_library.dir/PeriphDrivers/UART1.c.i
+
+CMakeFiles/periph_library.dir/PeriphDrivers/UART1.c.s: cmake_force
+	@$(CMAKE_COMMAND) -E cmake_echo_color --switch=$(COLOR) --green "Compiling C source to assembly CMakeFiles/periph_library.dir/PeriphDrivers/UART1.c.s"
+	arm-none-eabi-gcc $(C_DEFINES) $(C_INCLUDES) $(C_FLAGS) -S /home/rscott/Desktop/Flight_Controller/PeriphDrivers/UART1.c -o CMakeFiles/periph_library.dir/PeriphDrivers/UART1.c.s
+
+CMakeFiles/periph_library.dir/PeriphDrivers/dma.c.o: CMakeFiles/periph_library.dir/flags.make
+CMakeFiles/periph_library.dir/PeriphDrivers/dma.c.o: ../PeriphDrivers/dma.c
+CMakeFiles/periph_library.dir/PeriphDrivers/dma.c.o: CMakeFiles/periph_library.dir/compiler_depend.ts
+	@$(CMAKE_COMMAND) -E cmake_echo_color --switch=$(COLOR) --green --progress-dir=/home/rscott/Desktop/Flight_Controller/Build/CMakeFiles --progress-num=$(CMAKE_PROGRESS_4) "Building C object CMakeFiles/periph_library.dir/PeriphDrivers/dma.c.o"
+	arm-none-eabi-gcc $(C_DEFINES) $(C_INCLUDES) $(C_FLAGS) -MD -MT CMakeFiles/periph_library.dir/PeriphDrivers/dma.c.o -MF CMakeFiles/periph_library.dir/PeriphDrivers/dma.c.o.d -o CMakeFiles/periph_library.dir/PeriphDrivers/dma.c.o -c /home/rscott/Desktop/Flight_Controller/PeriphDrivers/dma.c
+
+CMakeFiles/periph_library.dir/PeriphDrivers/dma.c.i: cmake_force
+	@$(CMAKE_COMMAND) -E cmake_echo_color --switch=$(COLOR) --green "Preprocessing C source to CMakeFiles/periph_library.dir/PeriphDrivers/dma.c.i"
+	arm-none-eabi-gcc $(C_DEFINES) $(C_INCLUDES) $(C_FLAGS) -E /home/rscott/Desktop/Flight_Controller/PeriphDrivers/dma.c > CMakeFiles/periph_library.dir/PeriphDrivers/dma.c.i
+
+CMakeFiles/periph_library.dir/PeriphDrivers/dma.c.s: cmake_force
+	@$(CMAKE_COMMAND) -E cmake_echo_color --switch=$(COLOR) --green "Compiling C source to assembly CMakeFiles/periph_library.dir/PeriphDrivers/dma.c.s"
+	arm-none-eabi-gcc $(C_DEFINES) $(C_INCLUDES) $(C_FLAGS) -S /home/rscott/Desktop/Flight_Controller/PeriphDrivers/dma.c -o CMakeFiles/periph_library.dir/PeriphDrivers/dma.c.s
+
 # Object files for target periph_library
 periph_library_OBJECTS = \
 "CMakeFiles/periph_library.dir/PeriphDrivers/I2C.c.o" \
-"CMakeFiles/periph_library.dir/PeriphDrivers/SPI.c.o"
+"CMakeFiles/periph_library.dir/PeriphDrivers/SPI.c.o" \
+"CMakeFiles/periph_library.dir/PeriphDrivers/UART1.c.o" \
+"CMakeFiles/periph_library.dir/PeriphDrivers/dma.c.o"
 
 # External object files for target periph_library
 periph_library_EXTERNAL_OBJECTS =
 
 libperiph_library.a: CMakeFiles/periph_library.dir/PeriphDrivers/I2C.c.o
 libperiph_library.a: CMakeFiles/periph_library.dir/PeriphDrivers/SPI.c.o
+libperiph_library.a: CMakeFiles/periph_library.dir/PeriphDrivers/UART1.c.o
+libperiph_library.a: CMakeFiles/periph_library.dir/PeriphDrivers/dma.c.o
 libperiph_library.a: CMakeFiles/periph_library.dir/build.make
 libperiph_library.a: CMakeFiles/periph_library.dir/link.txt
-	@$(CMAKE_COMMAND) -E cmake_echo_color --switch=$(COLOR) --green --bold --progress-dir=/home/rscott/Desktop/Flight_Controller/Build/CMakeFiles --progress-num=$(CMAKE_PROGRESS_3) "Linking C static library libperiph_library.a"
+	@$(CMAKE_COMMAND) -E cmake_echo_color --switch=$(COLOR) --green --bold --progress-dir=/home/rscott/Desktop/Flight_Controller/Build/CMakeFiles --progress-num=$(CMAKE_PROGRESS_5) "Linking C static library libperiph_library.a"
 	$(CMAKE_COMMAND) -P CMakeFiles/periph_library.dir/cmake_clean_target.cmake
 	$(CMAKE_COMMAND) -E cmake_link_script CMakeFiles/periph_library.dir/link.txt --verbose=$(VERBOSE)
 

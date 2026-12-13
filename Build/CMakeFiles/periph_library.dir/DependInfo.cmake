@@ -10,6 +10,8 @@ set(CMAKE_DEPENDS_LANGUAGES
 set(CMAKE_DEPENDS_DEPENDENCY_FILES
   "/home/rscott/Desktop/Flight_Controller/PeriphDrivers/I2C.c" "CMakeFiles/periph_library.dir/PeriphDrivers/I2C.c.o" "gcc" "CMakeFiles/periph_library.dir/PeriphDrivers/I2C.c.o.d"
   "/home/rscott/Desktop/Flight_Controller/PeriphDrivers/SPI.c" "CMakeFiles/periph_library.dir/PeriphDrivers/SPI.c.o" "gcc" "CMakeFiles/periph_library.dir/PeriphDrivers/SPI.c.o.d"
+  "/home/rscott/Desktop/Flight_Controller/PeriphDrivers/UART1.c" "CMakeFiles/periph_library.dir/PeriphDrivers/UART1.c.o" "gcc" "CMakeFiles/periph_library.dir/PeriphDrivers/UART1.c.o.d"
+  "/home/rscott/Desktop/Flight_Controller/PeriphDrivers/dma.c" "CMakeFiles/periph_library.dir/PeriphDrivers/dma.c.o" "gcc" "CMakeFiles/periph_library.dir/PeriphDrivers/dma.c.o.d"
   )
 
 # Targets to which this target links.

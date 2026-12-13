@@ -24,6 +24,7 @@ set(CMAKE_ASM_TARGET_INCLUDE_PATH
   "../Drivers/CMSIS/Device/ST/STM32H7xx/Include"
   "../STM32H7/CMSIS/Include"
   "../STM32H7/CMSIS/Device/ST/STM32H7xx/Include"
+  "../Unity"
   )
 
 # The set of dependency files which are needed:

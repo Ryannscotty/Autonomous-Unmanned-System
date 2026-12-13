@@ -132,7 +132,7 @@ void SchedulerRun(void)
         {
             Scheduler_Tasks *runningTaskList = &SchedulerList[i];
 
-            if(!runningTaskList[i].isTaskPending)
+            if(!runningTaskList->isTaskPending)
             {
                 continue;
             }
@@ -140,24 +140,24 @@ void SchedulerRun(void)
             uint32_t TaskStartTime = DWT_Get_us_Ticks();
         
             StartTaskStopWatch();
-            runningTaskList[i].task_func();
-            StartTaskStopWatch();
+            runningTaskList->task_func();
+            EndTaskStopWatch();
             
             uint32_t ElaspedTimeIn_us = DWT_CyclesTo_us((DWT_Get_us_Ticks() - TaskStartTime));
             
-            runningTaskList[i].isTaskPending = false;
-            runningTaskList[i].last_tick = msTicks;
-            runningTaskList[i].TaskCount++;
+            runningTaskList->isTaskPending = false;
+            runningTaskList->last_tick = msTicks;
+            runningTaskList->TaskCount++;
 
             if(ElaspedTimeIn_us > TASK_OVERRUN)
             {
-                runningTaskList[i].overruns++;
+                runningTaskList->overruns++;
                 /*TODO: error handling for task overruns */ 
             }
 
-            if(ElaspedTimeIn_us > runningTaskList[i].MaxTaskTime)
+            if(ElaspedTimeIn_us > runningTaskList->MaxTaskTime)
             {
-                runningTaskList[i].MaxTaskTime = ElaspedTimeIn_us;
+                runningTaskList->MaxTaskTime = ElaspedTimeIn_us;
                 /*TODO: error handling for missed task deadlines*/ 
             }
         }

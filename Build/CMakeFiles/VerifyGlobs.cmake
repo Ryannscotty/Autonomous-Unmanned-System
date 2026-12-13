@@ -13,22 +13,24 @@ if(NOT "${NEW_GLOB}" STREQUAL "${OLD_GLOB}")
   file(TOUCH_NOCREATE "/home/rscott/Desktop/Flight_Controller/Build/CMakeFiles/cmake.verify_globs")
 endif()
 
-# UNITTEST_SOURCES at CMakeLists.txt:78 (file)
-file(GLOB_RECURSE NEW_GLOB LIST_DIRECTORIES false "/home/rscott/Desktop/Flight_Controller/HIL_UNIT_TEST/*.c")
+# PERIPH_SOURCES at CMakeLists.txt:51 (file)
+file(GLOB_RECURSE NEW_GLOB LIST_DIRECTORIES false "/home/rscott/Desktop/Flight_Controller/PeriphDrivers/*.c")
 set(OLD_GLOB
-  "/home/rscott/Desktop/Flight_Controller/HIL_UNIT_TEST/HIL_Clock_test.c"
-  "/home/rscott/Desktop/Flight_Controller/HIL_UNIT_TEST/Mock_task.c"
+  "/home/rscott/Desktop/Flight_Controller/PeriphDrivers/I2C.c"
+  "/home/rscott/Desktop/Flight_Controller/PeriphDrivers/SPI.c"
+  "/home/rscott/Desktop/Flight_Controller/PeriphDrivers/UART1.c"
+  "/home/rscott/Desktop/Flight_Controller/PeriphDrivers/dma.c"
   )
 if(NOT "${NEW_GLOB}" STREQUAL "${OLD_GLOB}")
   message("-- GLOB mismatch!")
   file(TOUCH_NOCREATE "/home/rscott/Desktop/Flight_Controller/Build/CMakeFiles/cmake.verify_globs")
 endif()
 
-# PERIPH_SOURCES at CMakeLists.txt:51 (file)
-file(GLOB_RECURSE NEW_GLOB LIST_DIRECTORIES false "/home/rscott/Desktop/Flight_Controller/PeriphDrivers/*.c")
+# UNITTEST_SOURCES at CMakeLists.txt:78 (file)
+file(GLOB_RECURSE NEW_GLOB LIST_DIRECTORIES false "/home/rscott/Desktop/Flight_Controller/Tests/HIL_UNIT_TEST/*.c")
 set(OLD_GLOB
-  "/home/rscott/Desktop/Flight_Controller/PeriphDrivers/I2C.c"
-  "/home/rscott/Desktop/Flight_Controller/PeriphDrivers/SPI.c"
+  "/home/rscott/Desktop/Flight_Controller/Tests/HIL_UNIT_TEST/HIL_Clock_test.c"
+  "/home/rscott/Desktop/Flight_Controller/Tests/HIL_UNIT_TEST/Mock_task.c"
   )
 if(NOT "${NEW_GLOB}" STREQUAL "${OLD_GLOB}")
   message("-- GLOB mismatch!")

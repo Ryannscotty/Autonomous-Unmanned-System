@@ -69,6 +69,88 @@ CMakeFiles/periph_library.dir/PeriphDrivers/SPI.c.o: ../PeriphDrivers/SPI.c \
   /usr/include/newlib/sys/stdio.h \
   /usr/lib/gcc/arm-none-eabi/10.3.1/include/stdbool.h
 
+CMakeFiles/periph_library.dir/PeriphDrivers/UART1.c.o: ../PeriphDrivers/UART1.c \
+  ../headers/UART1.h \
+  ../headers/stm32h723xx.h \
+  ../STM32H7/CMSIS/Include/core_cm7.h \
+  /usr/lib/gcc/arm-none-eabi/10.3.1/include/stdint.h \
+  ../STM32H7/CMSIS/Include/cmsis_version.h \
+  ../STM32H7/CMSIS/Include/cmsis_compiler.h \
+  ../STM32H7/CMSIS/Include/cmsis_gcc.h \
+  ../STM32H7/CMSIS/Include/mpu_armv7.h \
+  ../STM32H7/CMSIS/Include/cachel1_armv7.h \
+  ../headers/system_stm32h7xx.h \
+  /usr/include/newlib/stdio.h \
+  /usr/include/newlib/_ansi.h \
+  /usr/include/newlib/newlib.h \
+  /usr/include/newlib/_newlib_version.h \
+  /usr/include/newlib/sys/config.h \
+  /usr/include/newlib/machine/ieeefp.h \
+  /usr/include/newlib/sys/features.h \
+  /usr/include/newlib/sys/cdefs.h \
+  /usr/include/newlib/machine/_default_types.h \
+  /usr/lib/gcc/arm-none-eabi/10.3.1/include/stddef.h \
+  /usr/lib/gcc/arm-none-eabi/10.3.1/include/stdarg.h \
+  /usr/include/newlib/sys/reent.h \
+  /usr/include/newlib/_ansi.h \
+  /usr/include/newlib/sys/_types.h \
+  /usr/include/newlib/machine/_types.h \
+  /usr/include/newlib/sys/lock.h \
+  /usr/include/newlib/sys/types.h \
+  /usr/include/newlib/sys/_stdint.h \
+  /usr/include/newlib/sys/_pthreadtypes.h \
+  /usr/include/newlib/machine/types.h \
+  /usr/include/newlib/sys/stdio.h \
+  /usr/include/newlib/stdlib.h \
+  /usr/include/newlib/machine/stdlib.h \
+  /usr/lib/gcc/arm-none-eabi/10.3.1/include/stdbool.h
+
+CMakeFiles/periph_library.dir/PeriphDrivers/dma.c.o: ../PeriphDrivers/dma.c \
+  ../headers/dma.h \
+  ../headers/stm32h723xx.h \
+  ../STM32H7/CMSIS/Include/core_cm7.h \
+  /usr/lib/gcc/arm-none-eabi/10.3.1/include/stdint.h \
+  ../STM32H7/CMSIS/Include/cmsis_version.h \
+  ../STM32H7/CMSIS/Include/cmsis_compiler.h \
+  ../STM32H7/CMSIS/Include/cmsis_gcc.h \
+  ../STM32H7/CMSIS/Include/mpu_armv7.h \
+  ../STM32H7/CMSIS/Include/cachel1_armv7.h \
+  ../headers/system_stm32h7xx.h \
+  /usr/include/newlib/stdio.h \
+  /usr/include/newlib/_ansi.h \
+  /usr/include/newlib/newlib.h \
+  /usr/include/newlib/_newlib_version.h \
+  /usr/include/newlib/sys/config.h \
+  /usr/include/newlib/machine/ieeefp.h \
+  /usr/include/newlib/sys/features.h \
+  /usr/include/newlib/sys/cdefs.h \
+  /usr/include/newlib/machine/_default_types.h \
+  /usr/lib/gcc/arm-none-eabi/10.3.1/include/stddef.h \
+  /usr/lib/gcc/arm-none-eabi/10.3.1/include/stdarg.h \
+  /usr/include/newlib/sys/reent.h \
+  /usr/include/newlib/_ansi.h \
+  /usr/include/newlib/sys/_types.h \
+  /usr/include/newlib/machine/_types.h \
+  /usr/include/newlib/sys/lock.h \
+  /usr/include/newlib/sys/types.h \
+  /usr/include/newlib/sys/_stdint.h \
+  /usr/include/newlib/sys/_pthreadtypes.h \
+  /usr/include/newlib/machine/types.h \
+  /usr/include/newlib/sys/stdio.h \
+  /usr/lib/gcc/arm-none-eabi/10.3.1/include/stdbool.h \
+  /usr/include/newlib/stdlib.h \
+  /usr/include/newlib/machine/stdlib.h
+
+
+../headers/dma.h:
+
+/usr/include/newlib/machine/stdlib.h:
+
+../PeriphDrivers/dma.c:
+
+/usr/include/newlib/stdlib.h:
+
+../headers/UART1.h:
 
 ../headers/SPI.h:
 
@@ -81,6 +163,8 @@ CMakeFiles/periph_library.dir/PeriphDrivers/SPI.c.o: ../PeriphDrivers/SPI.c \
 /usr/include/newlib/_ansi.h:
 
 /usr/include/newlib/sys/config.h:
+
+../PeriphDrivers/UART1.c:
 
 ../headers/I2C.h:
 
