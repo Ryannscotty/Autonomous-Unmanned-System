@@ -93,7 +93,7 @@ A custom flight controller board designed in KiCad, currently in progress. The s
 [View Flight Controller Hardware details](Flight%20Controller%20Hardware/)
 
 ## **Implementation Status**
-- [x] `Mock_task.c`: Empty stub for each of the 18 scheduler tasks (`MOCK_LIST`), so the scheduler core can be flashed and verified on hardware
+- ✅ `Mock_task.c`: Empty stub for each of the 18 scheduler tasks (`MOCK_LIST`), so the scheduler core can be flashed and verified on hardware
 - [ ] `main.c` *(in progress)*: Runs the HIL clock test (480 MHz clock tree, MCO clock outputs, 1 kHz SysTick); scheduler start-up, peripheral init, and watchdog readback still to add
 - [ ] `scheduler.c` *(in progress)*: 18-task table, SysTick release, DWT per-task profiling, overrun and missed-deadline counters; not yet started from `main.c`
 - [ ] `watchdog.c` *(in progress; IWDG and TIM3 code currently in `Clocks.c`)*: IWDG reset (~100 ms) reloaded once per scheduler pass, plus a TIM3 one-pulse task stopwatch (10 ms); saving the hung task to an RTC backup register is still to do
